@@ -14,11 +14,11 @@ x install kind
 
 ## Code insight
 
-Total: **24,390** lines of code across **283** files in the top 5 languages.
+Total: **24,472** lines of code across **285** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 18,079 | 6,216 | 2,350 | 218 |
+| Go | 18,161 | 6,246 | 2,377 | 220 |
 | Bash | 3,036 | 879 | 475 | 6 |
 | Yaml | 1,013 | 61 | 1 | 25 |
 | Sh | 910 | 864 | 237 | 33 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,661 · **Forks**: 1,836 · **Open issues**: 2,070 · **Contributors**: 772
+- **Stars**: 15,664 · **Forks**: 1,838 · **Open issues**: 2,070 · **Contributors**: 777
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 1672 · **Open PRs**: 38 · **Closed issues**: 1875 · **Open issues**: 195 · **Commits**: 4914
+- **Releases**: 39 · **Merged PRs**: 1677 · **Open PRs**: 36 · **Closed issues**: 1876 · **Open issues**: 194 · **Commits**: 4922
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 10 | 8 | 1 | 4 | 13 |
-| last60d | 2026-10-02 | 0 | 14 | 16 | 2 | 5 | 18 |
-| 90d | 2026-09-02 | 0 | 18 | 21 | 6 | 5 | 21 |
-| last180d | 2026-06-04 | 1 | 48 | 29 | 18 | 11 | 56 |
-| 360d | 2025-12-06 | 3 | 103 | 34 | 38 | 19 | 175 |
-| last720d | 2024-12-11 | 8 | 203 | 37 | 130 | 46 | 549 |
+| 30d | 2026-11-02 | 0 | 12 | 10 | 1 | 4 | 17 |
+| last60d | 2026-10-03 | 0 | 16 | 18 | 2 | 5 | 22 |
+| 90d | 2026-09-03 | 0 | 20 | 22 | 5 | 5 | 26 |
+| last180d | 2026-06-05 | 1 | 52 | 28 | 19 | 10 | 61 |
+| 360d | 2025-12-07 | 3 | 108 | 32 | 39 | 18 | 180 |
+| last720d | 2024-12-12 | 8 | 204 | 35 | 131 | 45 | 552 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for kind lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:26:55Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:06:40Z._
