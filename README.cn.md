@@ -48,22 +48,22 @@ x install kind
 
 ## 流行度
 
-- **Star**: 15,664 · **Fork**: 1,838 · **开放 issue**: 2,070 · **贡献者**: 777
+- **Star**: 15,667 · **Fork**: 1,839 · **开放 issue**: 2,070 · **贡献者**: 778
 
 ## 累计统计
 
-- **发布数**: 39 · **已合并 PR**: 1677 · **开放 PR**: 36 · **已关闭 issue**: 1876 · **开放 issue**: 194 · **提交数**: 4922
+- **发布数**: 39 · **已合并 PR**: 1677 · **开放 PR**: 37 · **已关闭 issue**: 1876 · **开放 issue**: 194 · **提交数**: 4922
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 12 | 10 | 1 | 4 | 17 |
-| last60d | 2026-10-03 | 0 | 16 | 18 | 2 | 5 | 22 |
-| 90d | 2026-09-03 | 0 | 20 | 22 | 5 | 5 | 26 |
-| last180d | 2026-06-05 | 1 | 52 | 28 | 19 | 10 | 61 |
-| 360d | 2025-12-07 | 3 | 108 | 32 | 39 | 18 | 180 |
-| last720d | 2024-12-12 | 8 | 204 | 35 | 131 | 45 | 552 |
+| 30d | 2026-11-04 | 0 | 11 | 11 | 1 | 4 | 17 |
+| last60d | 2026-10-05 | 0 | 16 | 18 | 2 | 5 | 22 |
+| 90d | 2026-09-05 | 0 | 20 | 23 | 4 | 5 | 26 |
+| last180d | 2026-06-07 | 1 | 52 | 29 | 19 | 10 | 61 |
+| 360d | 2025-12-09 | 3 | 106 | 33 | 39 | 18 | 180 |
+| last720d | 2024-12-14 | 8 | 201 | 36 | 130 | 45 | 535 |
 
 ## Release 资产
 
@@ -80,6 +80,23 @@ x install kind
 | [kind-windows-amd64](https://github.com/kubernetes-sigs/kind/releases/download/v0.33.0/kind-windows-amd64) | 10.3 MiB | `native/win/x64` |
 | [kind-windows-amd64.sha256sum](https://github.com/kubernetes-sigs/kind/releases/download/v0.33.0/kind-windows-amd64.sha256sum) | 85 B | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kind) 上共有 **99** 个发行版报告此项目。**26** 个 ✅ 已是最新上游版本，**48** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.33.0` | ✅ latest |
+| Debian 14 | `0.33.0` | ✅ latest |
+| Debian 13 | `0.27.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.30.0` | ⚠️ outdated |
+| Arch | `0.33.0` | ✅ latest |
+| Homebrew | `0.33.0` | ✅ latest |
+| Fedora rawhide | `0.33.0` | ✅ latest |
+| Nix unstable | `0.33.0` | ✅ latest |
+| Alpine edge | `0.33.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.33.0` | ✅ latest |
+
 ## 改进这些数据
 
 kind 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kind` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -89,4 +106,4 @@ kind 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T23:06:41Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T02:24:41Z._
