@@ -14,12 +14,12 @@ x install kind
 
 ## Code insight
 
-Total: **24,569** lines of code across **285** files in the top 5 languages.
+Total: **24,642** lines of code across **287** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 18,258 | 6,247 | 2,379 | 220 |
-| Bash | 3,036 | 879 | 475 | 6 |
+| Bash | 3,082 | 923 | 487 | 8 |
 | Yaml | 1,013 | 61 | 1 | 25 |
 | Sh | 910 | 864 | 237 | 33 |
 | Css | 357 | 18 | 64 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.33.0` (2026-08-26)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-18
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 15,702 · **Forks**: 1,848 · **Open issues**: 2,072 · **Contributors**: 784
+- **Stars**: 15,701 · **Forks**: 1,848 · **Open issues**: 2,072 · **Contributors**: 784
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 1686 · **Open PRs**: 37 · **Closed issues**: 1877 · **Open issues**: 195 · **Commits**: 4940
+- **Releases**: 39 · **Merged PRs**: 1688 · **Open PRs**: 36 · **Closed issues**: 1877 · **Open issues**: 195 · **Commits**: 4951
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 11 | 13 | 0 | 5 | 13 |
-| last60d | 2026-10-19 | 0 | 21 | 18 | 2 | 6 | 27 |
-| 90d | 2026-09-19 | 0 | 27 | 25 | 4 | 6 | 33 |
-| last180d | 2026-06-21 | 1 | 53 | 30 | 18 | 11 | 60 |
-| 360d | 2025-12-23 | 2 | 102 | 34 | 34 | 19 | 164 |
-| last720d | 2024-12-28 | 7 | 206 | 36 | 129 | 45 | 545 |
+| 30d | 2026-11-19 | 0 | 10 | 12 | 0 | 4 | 22 |
+| last60d | 2026-10-20 | 0 | 23 | 17 | 2 | 6 | 36 |
+| 90d | 2026-09-20 | 0 | 29 | 24 | 4 | 6 | 42 |
+| last180d | 2026-06-22 | 1 | 53 | 29 | 18 | 11 | 69 |
+| 360d | 2025-12-24 | 2 | 104 | 33 | 34 | 19 | 173 |
+| last720d | 2024-12-29 | 7 | 208 | 35 | 129 | 45 | 556 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for kind lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:22:41Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:12:28Z._
