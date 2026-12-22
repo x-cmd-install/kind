@@ -2,123 +2,6 @@
   subrepo: devops
   binname: kind
   visiblename: kind
-  version: 0.31.0
-  origversion: 0.31.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.30.0
-  origversion: 0.30.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.29.0
-  origversion: 0.29.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.27.0
-  origversion: 0.27.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.26.0
-  origversion: 0.26.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.25.0
-  origversion: 0.25.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.24.0
-  origversion: 0.24.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.23.0
-  origversion: 0.23.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.22.0
-  origversion: 0.22.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.21.0
-  origversion: 0.21.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.20.0
-  origversion: 0.20.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.19.0
-  origversion: 0.19.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.18.0
-  origversion: 0.18.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
   version: 0.17.0
   origversion: 0.17.0-1~ops2deb
   status: legacy
@@ -178,20 +61,18 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
+- repo: nix_stable_24_05
   srcname: kind
-  binnames:
-    - kind
   visiblename: kind
-  version: 0.33.0
-  origversion: 0.33.0-1
-  status: newest
+  version: 0.23.0
+  origversion: null
+  status: outdated
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
   maintainers:
-    - team+kubernetes@tracker.debian.org
-    - arthurbd@debian.org
-  categories:
-    - universe/misc
+    - jaka@x-truder.net
+    - david.andrew.mckay@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_18
   subrepo: community
   srcname: kind
@@ -335,15 +216,6 @@
     - michal@polanski.me
   licenses:
     - Apache-2.0
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.33.0
-  origversion: 0.33.0-1~ops2deb
-  status: newest
-  maintainers:
-    - ops2deb@upciti.com
 - repo: alpine_3_22
   subrepo: community
   srcname: kind
@@ -470,32 +342,6 @@
   origversion: 0.33.0-r0
   status: newest
   summary: Kubernetes IN Docker - local clusters for testing Kubernetes
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_25
-  subrepo: community
-  srcname: kind
-  binname: kind-bash-completion
-  visiblename: kind-bash-completion
-  version: 0.33.0
-  origversion: 0.33.0-r0
-  status: newest
-  summary: Bash completions for kind
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_25
-  subrepo: community
-  srcname: kind
-  binname: kind-fish-completion
-  visiblename: kind-fish-completion
-  version: 0.33.0
-  origversion: 0.33.0-r0
-  status: newest
-  summary: Fish completions for kind
   maintainers:
     - michal@polanski.me
   licenses:
@@ -503,12 +349,38 @@
 - repo: chimera
   subrepo: user
   srcname: kind
-  binname: kind-zshcomp
-  visiblename: kind-zshcomp
+  binname: kind
+  visiblename: kind
   version: 0.31.0
-  origversion: 0.31.0-r6
+  origversion: 0.31.0-r7
   status: outdated
-  summary: Containerized Kubernetes Environment in Docker (zsh completions)
+  summary: Containerized Kubernetes Environment in Docker
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kind
+  binname: kind-bash-completion
+  visiblename: kind-bash-completion
+  version: 0.33.0
+  origversion: 0.33.0-r0
+  status: newest
+  summary: Bash completions for kind
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kind
+  binname: kind-fish-completion
+  visiblename: kind-fish-completion
+  version: 0.33.0
+  origversion: 0.33.0-r0
+  status: newest
+  summary: Fish completions for kind
+  maintainers:
+    - michal@polanski.me
   licenses:
     - Apache-2.0
 - repo: alpine_3_25
@@ -640,15 +512,15 @@
     - sourgrasses@aur
   licenses:
     - Apache
-- repo: chimera
-  subrepo: user
+- repo: manjaro_stable
+  subrepo: extra
   srcname: kind
   binname: kind
   visiblename: kind
-  version: 0.31.0
-  origversion: 0.31.0-r6
-  status: outdated
-  summary: Containerized Kubernetes Environment in Docker
+  version: 0.33.0
+  origversion: 0.33.0-1
+  status: newest
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
   licenses:
     - Apache-2.0
 - repo: chimera
@@ -657,7 +529,7 @@
   binname: kind-bashcomp
   visiblename: kind-bashcomp
   version: 0.31.0
-  origversion: 0.31.0-r6
+  origversion: 0.31.0-r7
   status: outdated
   summary: Containerized Kubernetes Environment in Docker (bash completions)
   licenses:
@@ -668,9 +540,20 @@
   binname: kind-fishcomp
   visiblename: kind-fishcomp
   version: 0.31.0
-  origversion: 0.31.0-r6
+  origversion: 0.31.0-r7
   status: outdated
   summary: Containerized Kubernetes Environment in Docker (fish completions)
+  licenses:
+    - Apache-2.0
+- repo: chimera
+  subrepo: user
+  srcname: kind
+  binname: kind-zshcomp
+  visiblename: kind-zshcomp
+  version: 0.31.0
+  origversion: 0.31.0-r7
+  status: outdated
+  summary: Containerized Kubernetes Environment in Docker (zsh completions)
   licenses:
     - Apache-2.0
 - repo: chocolatey
@@ -814,6 +697,28 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC-BY-4.0 AND MIT
   categories:
     - Unspecified
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: kind
+  binname: kind
+  visiblename: kind
+  version: 0.33.0
+  origversion: 0.33.0-1
+  status: newest
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: kind
+  binname: kind
+  visiblename: kind
+  version: 0.33.0
+  origversion: 0.33.0-1
+  status: newest
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  licenses:
+    - Apache-2.0
 - repo: fedora_45
   subrepo: release
   srcname: kind
@@ -925,15 +830,6 @@
     - MIT
   categories:
     - app-containers
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.32.0
-  origversion: 0.32.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: liguros_develop
   srcname: app-containers/kind
   visiblename: app-containers/kind
@@ -982,51 +878,6 @@
     - Apache-2
   categories:
     - sysutils
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: kind
-  binname: kind
-  visiblename: kind
-  version: 0.33.0
-  origversion: 0.33.0-1
-  status: newest
-  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: kind
-  binname: kind
-  visiblename: kind
-  version: 0.33.0
-  origversion: 0.33.0-1
-  status: newest
-  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kind
-  binname: kind
-  visiblename: kind
-  version: 0.33.0
-  origversion: 0.33.0-1
-  status: newest
-  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_05
-  srcname: kind
-  visiblename: kind
-  version: 0.23.0
-  origversion: null
-  status: outdated
-  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
-  maintainers:
-    - jaka@x-truder.net
-    - david.andrew.mckay@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_24_11
   srcname: kind
   visiblename: kind
@@ -1108,7 +959,7 @@
     - kind-zsh-completion
   visiblename: kind
   version: 0.33.0
-  origversion: 0.33.0-1.1
+  origversion: 0.33.0-1.2
   status: newest
   summary: Kubernetes IN Docker - local clusters for testing Kubernetes
   licenses:
@@ -1116,7 +967,7 @@
   categories:
     - Unspecified
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: kind
   binnames:
     - kind
@@ -1130,7 +981,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: kind
   binnames:
     - kind
@@ -1260,3 +1111,152 @@
     - arthurbdiniz@gmail.com
   categories:
     - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: kind
+  binnames:
+    - kind
+  visiblename: kind
+  version: 0.33.0
+  origversion: 0.33.0-1
+  status: newest
+  maintainers:
+    - team+kubernetes@tracker.debian.org
+    - arthurbd@debian.org
+  categories:
+    - universe/misc
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.33.0
+  origversion: 0.33.0-1~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.32.0
+  origversion: 0.32.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.31.0
+  origversion: 0.31.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.30.0
+  origversion: 0.30.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.29.0
+  origversion: 0.29.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.27.0
+  origversion: 0.27.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.26.0
+  origversion: 0.26.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.25.0
+  origversion: 0.25.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.24.0
+  origversion: 0.24.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.23.0
+  origversion: 0.23.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.22.0
+  origversion: 0.22.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.21.0
+  origversion: 0.21.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.20.0
+  origversion: 0.20.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.19.0
+  origversion: 0.19.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.18.0
+  origversion: 0.18.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
