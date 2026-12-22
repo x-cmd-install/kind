@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,706 · **Forks**: 1,851 · **Open issues**: 2,072 · **Contributors**: 784
+- **Stars**: 15,708 · **Forks**: 1,854 · **Open issues**: 2,074 · **Contributors**: 785
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 1688 · **Open PRs**: 38 · **Closed issues**: 1877 · **Open issues**: 195 · **Commits**: 4951
+- **Releases**: 39 · **Merged PRs**: 1688 · **Open PRs**: 39 · **Closed issues**: 1878 · **Open issues**: 196 · **Commits**: 4951
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 10 | 14 | 0 | 4 | 21 |
-| last60d | 2026-10-22 | 0 | 22 | 18 | 2 | 6 | 34 |
-| 90d | 2026-09-22 | 0 | 28 | 26 | 4 | 6 | 39 |
-| last180d | 2026-06-24 | 1 | 53 | 31 | 18 | 11 | 64 |
-| 360d | 2025-12-26 | 2 | 104 | 35 | 34 | 19 | 172 |
-| last720d | 2024-12-31 | 7 | 208 | 37 | 129 | 44 | 556 |
+| 30d | 2026-11-22 | 0 | 10 | 15 | 1 | 5 | 21 |
+| last60d | 2026-10-23 | 0 | 22 | 19 | 3 | 7 | 34 |
+| 90d | 2026-09-23 | 0 | 28 | 26 | 5 | 7 | 39 |
+| last180d | 2026-06-25 | 1 | 51 | 32 | 18 | 12 | 64 |
+| 360d | 2025-12-27 | 2 | 104 | 36 | 35 | 20 | 172 |
+| last720d | 2025-01-01 | 7 | 208 | 38 | 130 | 45 | 556 |
 
 ## Release assets
 
@@ -80,6 +80,23 @@ Lowest-scoring checks:
 | [kind-windows-amd64](https://github.com/kubernetes-sigs/kind/releases/download/v0.33.0/kind-windows-amd64) | 10.3 MiB | `native/win/x64` |
 | [kind-windows-amd64.sha256sum](https://github.com/kubernetes-sigs/kind/releases/download/v0.33.0/kind-windows-amd64.sha256sum) | 85 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **103** distros on [repology.org](https://repology.org/project/kind). **30** are ✅ on the latest upstream release, **48** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.33.0` | ✅ latest |
+| Debian 14 | `0.33.0` | ✅ latest |
+| Debian 13 | `0.27.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.30.0` | ⚠️ outdated |
+| Arch | `0.33.0` | ✅ latest |
+| Homebrew | `0.33.0` | ✅ latest |
+| Fedora rawhide | `0.33.0` | ✅ latest |
+| Nix unstable | `0.33.0` | ✅ latest |
+| Alpine edge | `0.33.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.33.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kind lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kind` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +106,4 @@ Install metadata for kind lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:40:34Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:47:14Z._
