@@ -14,11 +14,11 @@ x install kind
 
 ## Code insight
 
-Total: **24,642** lines of code across **287** files in the top 5 languages.
+Total: **24,744** lines of code across **290** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 18,258 | 6,247 | 2,379 | 220 |
+| Go | 18,360 | 6,294 | 2,399 | 223 |
 | Bash | 3,082 | 923 | 487 | 8 |
 | Yaml | 1,013 | 61 | 1 | 25 |
 | Sh | 910 | 864 | 237 | 33 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.33.0` (2026-08-26)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-22
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 15,708 · **Forks**: 1,854 · **Open issues**: 2,074 · **Contributors**: 785
+- **Stars**: 15,708 · **Forks**: 1,855 · **Open issues**: 2,074 · **Contributors**: 786
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 1688 · **Open PRs**: 39 · **Closed issues**: 1878 · **Open issues**: 196 · **Commits**: 4951
+- **Releases**: 39 · **Merged PRs**: 1689 · **Open PRs**: 39 · **Closed issues**: 1878 · **Open issues**: 196 · **Commits**: 4953
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 10 | 15 | 1 | 5 | 21 |
-| last60d | 2026-10-23 | 0 | 22 | 19 | 3 | 7 | 34 |
-| 90d | 2026-09-23 | 0 | 28 | 26 | 5 | 7 | 39 |
-| last180d | 2026-06-25 | 1 | 51 | 32 | 18 | 12 | 64 |
-| 360d | 2025-12-27 | 2 | 104 | 36 | 35 | 20 | 172 |
-| last720d | 2025-01-01 | 7 | 208 | 38 | 130 | 45 | 556 |
+| 30d | 2026-11-23 | 0 | 10 | 15 | 1 | 5 | 22 |
+| last60d | 2026-10-24 | 0 | 22 | 19 | 3 | 7 | 35 |
+| 90d | 2026-09-24 | 0 | 28 | 26 | 5 | 7 | 40 |
+| last180d | 2026-06-26 | 1 | 52 | 32 | 18 | 11 | 65 |
+| 360d | 2025-12-28 | 2 | 105 | 36 | 35 | 20 | 173 |
+| last720d | 2025-01-02 | 7 | 209 | 38 | 130 | 44 | 558 |
 
 ## Release assets
 
@@ -80,23 +80,6 @@ Lowest-scoring checks:
 | [kind-windows-amd64](https://github.com/kubernetes-sigs/kind/releases/download/v0.33.0/kind-windows-amd64) | 10.3 MiB | `native/win/x64` |
 | [kind-windows-amd64.sha256sum](https://github.com/kubernetes-sigs/kind/releases/download/v0.33.0/kind-windows-amd64.sha256sum) | 85 B | `native/win/x64` |
 
-## Distribution status
-
-Reported by **103** distros on [repology.org](https://repology.org/project/kind). **30** are ✅ on the latest upstream release, **48** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.33.0` | ✅ latest |
-| Debian 14 | `0.33.0` | ✅ latest |
-| Debian 13 | `0.27.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.30.0` | ⚠️ outdated |
-| Arch | `0.33.0` | ✅ latest |
-| Homebrew | `0.33.0` | ✅ latest |
-| Fedora rawhide | `0.33.0` | ✅ latest |
-| Nix unstable | `0.33.0` | ✅ latest |
-| Alpine edge | `0.33.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.33.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for kind lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kind` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -106,4 +89,4 @@ Install metadata for kind lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:47:14Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:08:57Z._
