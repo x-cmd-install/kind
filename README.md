@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,712 · **Forks**: 1,857 · **Open issues**: 2,075 · **Contributors**: 788
+- **Stars**: 15,715 · **Forks**: 1,858 · **Open issues**: 2,075 · **Contributors**: 788
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 1692 · **Open PRs**: 42 · **Closed issues**: 1880 · **Open issues**: 195 · **Commits**: 4959
+- **Releases**: 39 · **Merged PRs**: 1692 · **Open PRs**: 43 · **Closed issues**: 1880 · **Open issues**: 195 · **Commits**: 4959
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 13 | 14 | 2 | 3 | 25 |
-| last60d | 2026-10-27 | 0 | 24 | 21 | 4 | 7 | 38 |
-| 90d | 2026-09-27 | 0 | 30 | 28 | 5 | 7 | 43 |
-| last180d | 2026-06-29 | 1 | 52 | 35 | 19 | 11 | 68 |
-| 360d | 2025-12-31 | 2 | 108 | 39 | 37 | 19 | 176 |
-| last720d | 2025-01-05 | 7 | 211 | 41 | 130 | 42 | 564 |
+| 30d | 2026-11-27 | 0 | 13 | 15 | 2 | 3 | 25 |
+| last60d | 2026-10-28 | 0 | 24 | 22 | 4 | 7 | 38 |
+| 90d | 2026-09-28 | 0 | 29 | 29 | 5 | 7 | 43 |
+| last180d | 2026-06-30 | 1 | 52 | 36 | 19 | 11 | 68 |
+| 360d | 2026-01-01 | 2 | 107 | 40 | 37 | 19 | 176 |
+| last720d | 2025-01-06 | 7 | 211 | 42 | 130 | 42 | 564 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for kind lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:54:14Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:45:22Z._
