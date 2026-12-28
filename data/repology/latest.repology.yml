@@ -2,47 +2,20 @@
   subrepo: devops
   binname: kind
   visiblename: kind
-  version: 0.17.0
-  origversion: 0.17.0-1~ops2deb
+  version: 0.11.1
+  origversion: 0.11.1-3~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
+- repo: scoop
+  subrepo: main
   binname: kind
   visiblename: kind
-  version: 0.16.0
-  origversion: 0.16.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.15.0
-  origversion: 0.15.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.14.0
-  origversion: 0.14.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.13.0
-  origversion: 0.13.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
+  version: 0.33.0
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0
 - repo: wakemeops
   subrepo: devops
   binname: kind
@@ -52,27 +25,6 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: kind
-  visiblename: kind
-  version: 0.11.1
-  origversion: 0.11.1-3~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: nix_stable_24_05
-  srcname: kind
-  visiblename: kind
-  version: 0.23.0
-  origversion: null
-  status: outdated
-  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
-  maintainers:
-    - jaka@x-truder.net
-    - david.andrew.mckay@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_18
   subrepo: community
   srcname: kind
@@ -237,110 +189,6 @@
   version: 0.30.0
   origversion: 0.30.0-r7
   status: outdated
-  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kind
-  binname: kind-bash-completion
-  visiblename: kind-bash-completion
-  version: 0.30.0
-  origversion: 0.30.0-r7
-  status: outdated
-  summary: Bash completions for kind
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kind
-  binname: kind-fish-completion
-  visiblename: kind-fish-completion
-  version: 0.30.0
-  origversion: 0.30.0-r7
-  status: outdated
-  summary: Fish completions for kind
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: kind
-  binname: kind-zsh-completion
-  visiblename: kind-zsh-completion
-  version: 0.30.0
-  origversion: 0.30.0-r7
-  status: outdated
-  summary: Zsh completions for kind
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kind
-  binname: kind
-  visiblename: kind
-  version: 0.31.0
-  origversion: 0.31.0-r6
-  status: outdated
-  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kind
-  binname: kind-bash-completion
-  visiblename: kind-bash-completion
-  version: 0.31.0
-  origversion: 0.31.0-r6
-  status: outdated
-  summary: Bash completions for kind
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kind
-  binname: kind-fish-completion
-  visiblename: kind-fish-completion
-  version: 0.31.0
-  origversion: 0.31.0-r6
-  status: outdated
-  summary: Fish completions for kind
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: kind
-  binname: kind-zsh-completion
-  visiblename: kind-zsh-completion
-  version: 0.31.0
-  origversion: 0.31.0-r6
-  status: outdated
-  summary: Zsh completions for kind
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_25
-  subrepo: community
-  srcname: kind
-  binname: kind
-  visiblename: kind
-  version: 0.33.0
-  origversion: 0.33.0-r0
-  status: newest
   summary: Kubernetes IN Docker - local clusters for testing Kubernetes
   maintainers:
     - michal@polanski.me
@@ -349,12 +197,116 @@
 - repo: chimera
   subrepo: user
   srcname: kind
-  binname: kind
-  visiblename: kind
+  binname: kind-zshcomp
+  visiblename: kind-zshcomp
   version: 0.31.0
   origversion: 0.31.0-r7
   status: outdated
-  summary: Containerized Kubernetes Environment in Docker
+  summary: Containerized Kubernetes Environment in Docker (zsh completions)
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kind
+  binname: kind-bash-completion
+  visiblename: kind-bash-completion
+  version: 0.30.0
+  origversion: 0.30.0-r7
+  status: outdated
+  summary: Bash completions for kind
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kind
+  binname: kind-fish-completion
+  visiblename: kind-fish-completion
+  version: 0.30.0
+  origversion: 0.30.0-r7
+  status: outdated
+  summary: Fish completions for kind
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: kind
+  binname: kind-zsh-completion
+  visiblename: kind-zsh-completion
+  version: 0.30.0
+  origversion: 0.30.0-r7
+  status: outdated
+  summary: Zsh completions for kind
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kind
+  binname: kind
+  visiblename: kind
+  version: 0.31.0
+  origversion: 0.31.0-r6
+  status: outdated
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kind
+  binname: kind-bash-completion
+  visiblename: kind-bash-completion
+  version: 0.31.0
+  origversion: 0.31.0-r6
+  status: outdated
+  summary: Bash completions for kind
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kind
+  binname: kind-fish-completion
+  visiblename: kind-fish-completion
+  version: 0.31.0
+  origversion: 0.31.0-r6
+  status: outdated
+  summary: Fish completions for kind
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: kind
+  binname: kind-zsh-completion
+  visiblename: kind-zsh-completion
+  version: 0.31.0
+  origversion: 0.31.0-r6
+  status: outdated
+  summary: Zsh completions for kind
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kind
+  binname: kind
+  visiblename: kind
+  version: 0.33.0
+  origversion: 0.33.0-r0
+  status: newest
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  maintainers:
+    - michal@polanski.me
   licenses:
     - Apache-2.0
 - repo: alpine_3_25
@@ -383,6 +335,13 @@
     - michal@polanski.me
   licenses:
     - Apache-2.0
+- repo: chocolatey
+  binname: kind
+  visiblename: Kind
+  version: 0.33.0
+  origversion: null
+  status: newest
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
 - repo: alpine_3_25
   subrepo: community
   srcname: kind
@@ -512,15 +471,15 @@
     - sourgrasses@aur
   licenses:
     - Apache
-- repo: manjaro_stable
-  subrepo: extra
+- repo: chimera
+  subrepo: user
   srcname: kind
   binname: kind
   visiblename: kind
-  version: 0.33.0
-  origversion: 0.33.0-1
-  status: newest
-  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  version: 0.31.0
+  origversion: 0.31.0-r7
+  status: outdated
+  summary: Containerized Kubernetes Environment in Docker
   licenses:
     - Apache-2.0
 - repo: chimera
@@ -545,24 +504,6 @@
   summary: Containerized Kubernetes Environment in Docker (fish completions)
   licenses:
     - Apache-2.0
-- repo: chimera
-  subrepo: user
-  srcname: kind
-  binname: kind-zshcomp
-  visiblename: kind-zshcomp
-  version: 0.31.0
-  origversion: 0.31.0-r7
-  status: outdated
-  summary: Containerized Kubernetes Environment in Docker (zsh completions)
-  licenses:
-    - Apache-2.0
-- repo: chocolatey
-  binname: kind
-  visiblename: Kind
-  version: 0.33.0
-  origversion: null
-  status: newest
-  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
 - repo: debian_13
   subrepo: trixie/main
   srcname: kind
@@ -666,22 +607,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: kind
-  binnames:
-    - kind
-    - kind-debuginfo
-    - kind-debugsource
-  visiblename: kind
-  version: 0.31.0
-  origversion: 0.31.0-4.fc44
-  status: outdated
-  summary: Kubernetes IN Docker
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC-BY-4.0 AND MIT
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: release
   srcname: kind
   binnames:
@@ -697,28 +622,22 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC-BY-4.0 AND MIT
   categories:
     - Unspecified
-- repo: manjaro_testing
-  subrepo: extra
+- repo: fedora_44
+  subrepo: updates
   srcname: kind
-  binname: kind
+  binnames:
+    - kind
+    - kind-debuginfo
+    - kind-debugsource
   visiblename: kind
-  version: 0.33.0
-  origversion: 0.33.0-1
-  status: newest
-  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  version: 0.31.0
+  origversion: 0.31.0-4.fc44
+  status: outdated
+  summary: Kubernetes IN Docker
   licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kind
-  binname: kind
-  visiblename: kind
-  version: 0.33.0
-  origversion: 0.33.0-1
-  status: newest
-  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
-  licenses:
-    - Apache-2.0
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC-BY-4.0 AND MIT
+  categories:
+    - Unspecified
 - repo: fedora_45
   subrepo: release
   srcname: kind
@@ -768,6 +687,18 @@
     - MIT
   categories:
     - app-containers
+- repo: nix_stable_25_11
+  srcname: kind
+  visiblename: kind
+  version: 0.30.0
+  origversion: null
+  status: outdated
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  maintainers:
+    - jaka@x-truder.net
+    - david.andrew.mckay@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: gentoo_ovl_guru
   srcname: app-containers/kind
   visiblename: app-containers/kind
@@ -878,6 +809,51 @@
     - Apache-2
   categories:
     - sysutils
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: kind
+  binname: kind
+  visiblename: kind
+  version: 0.33.0
+  origversion: 0.33.0-1
+  status: newest
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: kind
+  binname: kind
+  visiblename: kind
+  version: 0.33.0
+  origversion: 0.33.0-1
+  status: newest
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  licenses:
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: kind
+  binname: kind
+  visiblename: kind
+  version: 0.33.0
+  origversion: 0.33.0-1
+  status: newest
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_05
+  srcname: kind
+  visiblename: kind
+  version: 0.23.0
+  origversion: null
+  status: outdated
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  maintainers:
+    - jaka@x-truder.net
+    - david.andrew.mckay@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_24_11
   srcname: kind
   visiblename: kind
@@ -894,18 +870,6 @@
   srcname: kind
   visiblename: kind
   version: 0.29.0
-  origversion: null
-  status: outdated
-  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
-  maintainers:
-    - jaka@x-truder.net
-    - david.andrew.mckay@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: kind
-  visiblename: kind
-  version: 0.30.0
   origversion: null
   status: outdated
   summary: Kubernetes IN Docker - local clusters for testing Kubernetes
@@ -1036,15 +1000,6 @@
     - arthurbd@debian.org
   categories:
     - misc
-- repo: scoop
-  subrepo: main
-  binname: kind
-  visiblename: kind
-  version: 0.33.0
-  origversion: null
-  status: newest
-  licenses:
-    - Apache-2.0
 - repo: spack
   srcname: kind
   visiblename: kind
@@ -1125,6 +1080,31 @@
     - arthurbd@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: kind-bin
+  binname: kind-bin
+  visiblename: kind-bin
+  version: 0.33.0
+  origversion: 0.33.0-1
+  status: newest
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  maintainers:
+    - analbeard@aur
+    - tongpu@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: kind-git
+  binname: kind-git
+  visiblename: kind-git
+  version: 0.11.1.r244.g92e01d72
+  origversion: 0.11.1.r244.g92e01d72-1
+  status: rolling
+  summary: Kubernetes IN Docker - local clusters for testing Kubernetes
+  maintainers:
+    - sourgrasses@aur
+  licenses:
+    - Apache
 - repo: wakemeops
   subrepo: devops
   binname: kind
@@ -1257,6 +1237,51 @@
   visiblename: kind
   version: 0.18.0
   origversion: 0.18.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.17.0
+  origversion: 0.17.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.16.0
+  origversion: 0.16.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.15.0
+  origversion: 0.15.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.14.0
+  origversion: 0.14.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: kind
+  visiblename: kind
+  version: 0.13.0
+  origversion: 0.13.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
