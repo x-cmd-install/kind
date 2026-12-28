@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 13 | 15 | 2 | 3 | 25 |
-| last60d | 2026-10-28 | 0 | 24 | 22 | 4 | 7 | 38 |
-| 90d | 2026-09-28 | 0 | 29 | 29 | 5 | 7 | 43 |
-| last180d | 2026-06-30 | 1 | 52 | 36 | 19 | 11 | 68 |
-| 360d | 2026-01-01 | 2 | 107 | 40 | 37 | 19 | 176 |
-| last720d | 2025-01-06 | 7 | 211 | 42 | 130 | 42 | 564 |
+| 30d | 2026-11-28 | 0 | 11 | 15 | 2 | 3 | 17 |
+| last60d | 2026-10-29 | 0 | 23 | 22 | 4 | 7 | 35 |
+| 90d | 2026-09-29 | 0 | 29 | 29 | 5 | 7 | 42 |
+| last180d | 2026-07-01 | 1 | 52 | 36 | 19 | 11 | 68 |
+| 360d | 2026-01-02 | 2 | 107 | 40 | 37 | 19 | 175 |
+| last720d | 2025-01-07 | 7 | 210 | 42 | 129 | 42 | 564 |
 
 ## Release assets
 
@@ -80,6 +80,23 @@ Lowest-scoring checks:
 | [kind-windows-amd64](https://github.com/kubernetes-sigs/kind/releases/download/v0.33.0/kind-windows-amd64) | 10.3 MiB | `native/win/x64` |
 | [kind-windows-amd64.sha256sum](https://github.com/kubernetes-sigs/kind/releases/download/v0.33.0/kind-windows-amd64.sha256sum) | 85 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **105** distros on [repology.org](https://repology.org/project/kind). **31** are ✅ on the latest upstream release, **48** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.33.0` | ✅ latest |
+| Debian 14 | `0.33.0` | ✅ latest |
+| Debian 13 | `0.27.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.30.0` | ⚠️ outdated |
+| Arch | `0.33.0` | ✅ latest |
+| Homebrew | `0.33.0` | ✅ latest |
+| Fedora rawhide | `0.33.0` | ✅ latest |
+| Nix unstable | `0.33.0` | ✅ latest |
+| Alpine edge | `0.33.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.33.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kind lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kind` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +106,4 @@ Install metadata for kind lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:45:22Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:31:47Z._
